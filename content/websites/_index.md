@@ -1,8 +1,8 @@
 ---
-title: "Websites"
-summary: "课程内容整理复习"
+title: "Projects"
+summary: "我做的项目与工具"
+description: "项目与工具：自研国际象棋 AI、北大成绩与 GPA 工具，以及课程复习网站。"
+aliases: ["/projects/"]
 ---
 
-由本人整理整合资料，agent 搓出的复习网站，用于背书和做题。
-
-感谢Claude大人和 DeepSeek 大人的支持。
+我做的项目与工具。课程复习网站由我整理资料、借助 AI 辅助搭建，用于背书和自测。

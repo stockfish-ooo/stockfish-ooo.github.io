@@ -1,0 +1,9 @@
+{{- $src := .Get "src" -}}
+{{- $title := .Get "title" | default "在线使用" -}}
+<div class="embed-actions">
+    <a class="btn btn-primary" href="{{ $src }}" target="_blank" rel="noopener">全屏打开</a>
+</div>
+<div class="embed-frame">
+    <iframe src="{{ $src }}" title="{{ $title }}" loading="lazy"></iframe>
+</div>
+<p class="embed-fallback">如果上方没有加载出来，可以<a href="{{ $src }}" target="_blank" rel="noopener">直接打开这个页面</a>。</p>

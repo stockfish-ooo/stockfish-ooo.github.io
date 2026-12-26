@@ -2,14 +2,14 @@
 title: "一元、多元函数的极限与连续"
 date: 2026-06-18T12:00:00+08:00
 draft: false
+weight: 2
+summary: "涵盖一元函数与多元函数的极限定义、性质、计算方法，以及连续性的判定与相关定理。"
+description: "涵盖一元函数与多元函数的极限定义、性质、计算方法，以及连续性的判定与相关定理。"
+tags: ["数学分析", "极限", "连续性"]
+categories: ["课程笔记"]
+ShowToc: false
 ---
 
 涵盖一元函数与多元函数的极限定义、性质、计算方法，以及连续性的判定与相关定理。
 
-[下载 PDF](/pdf/limits-and-continuity.pdf)
-
----
-
-## 在线阅读
-
-<iframe src="/pdf/limits-and-continuity.pdf" width="100%" height="800px" style="border: 1px solid #ddd; border-radius: 8px;"></iframe>
+{{< pdf src="/pdf/limits-and-continuity.pdf" title="一元、多元函数的极限与连续 PDF 在线阅读" >}}

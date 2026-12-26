@@ -1,0 +1,10 @@
+{{- $src := .Get "src" -}}
+{{- $title := .Get "title" | default "PDF 在线阅读" -}}
+<div class="embed-actions">
+    <a class="btn btn-primary" href="{{ $src }}" download>下载 PDF</a>
+    <a class="btn" href="{{ $src }}" target="_blank" rel="noopener">在新标签打开</a>
+</div>
+<div class="embed-frame">
+    <iframe src="{{ $src }}" title="{{ $title }}" loading="lazy"></iframe>
+</div>
+<p class="embed-fallback">如果上方没有加载出来，可以<a href="{{ $src }}" target="_blank" rel="noopener">直接打开 PDF</a>。</p>

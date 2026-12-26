@@ -1,8 +1,7 @@
 ---
-date: '2025-12-14T14:56:32+08:00'
-draft: false
-title: Blog
+title: "Blog"
+summary: "随笔与生活记录"
+description: "为了尽可能地记住一些事，随便写写。"
 ---
 
 为了尽可能地记住一些事，随便写写。
-

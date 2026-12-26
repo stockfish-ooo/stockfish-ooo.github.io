@@ -1,15 +1,30 @@
 {{- with site.Params.homeInfoParams }}
 <article class="first-entry home-info">
-    {{- if .imageUrl }}
-    <div class="home-avatar">
-        <img src="{{ .imageUrl | absURL }}" alt="avatar" width="{{ .imageWidth | default 120 }}" height="{{ .imageHeight | default 120 }}" style="border-radius: 50%; object-fit: cover;" />
-    </div>
-    {{- end }}
-    <header class="entry-header">
-        <h1>{{ .Title | markdownify }}</h1>
-    </header>
-    <div class="entry-content">
-        {{ .Content | markdownify }}
+    <div class="home-hero">
+        {{- if .imageUrl }}
+        <div class="home-avatar">
+            <img src="{{ .imageUrl | absURL }}" alt="Zhuocheng Zhu（朱拙诚）的头像" width="{{ .imageWidth | default 120 }}" height="{{ .imageHeight | default 120 }}" />
+        </div>
+        {{- end }}
+        <div class="home-intro">
+            <p class="home-eyebrow">Peking University Health Science Center</p>
+            <header class="entry-header">
+                <h1>{{ .Title | markdownify }}</h1>
+            </header>
+            <div class="entry-content">
+                {{ .Content | markdownify }}
+            </div>
+            {{- with .interests }}
+            <ul class="interest-chips" aria-label="研究兴趣">
+                {{- range . }}<li>{{ . }}</li>{{- end }}
+            </ul>
+            {{- end }}
+            <nav class="home-actions" aria-label="主要入口">
+                <a class="btn btn-primary" href="/notes/">课程笔记</a>
+                <a class="btn" href="/websites/">项目</a>
+                <a class="btn" href="/about/">关于我</a>
+            </nav>
+        </div>
     </div>
     <footer class="entry-footer">
         {{ partial "social_icons.html" (dict "align" site.Params.homeInfoParams.AlignSocialIconsTo) }}
