@@ -1,5 +1,6 @@
 baseURL = "https://stockfish-ooo.github.io/"
 languageCode = "zh-cn"
+defaultContentLanguage = "zh-cn"
 title = "Zhuocheng Zhu"
 theme = "PaperMod"
 hasCJKLanguage = true

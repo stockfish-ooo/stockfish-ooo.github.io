@@ -864,3 +864,50 @@ a:focus-visible, button:focus-visible, input:focus-visible {
         width: 100%;
     }
 }
+
+/* Prev/Next: compact, no wasted height */
+.paginav {
+    margin-top: 32px;
+    line-height: 1.45;
+}
+
+.paginav a {
+    padding-top: 12px;
+    padding-bottom: 12px;
+    border-radius: 14px;
+}
+
+.paginav .prev {
+    padding-inline-start: 56px;
+    padding-inline-end: 20px;
+}
+
+.paginav .next {
+    padding-inline-end: 56px;
+}
+
+.paginav .title {
+    margin-bottom: 2px;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    line-height: 1.4;
+}
+
+.paginav a > span:not(.title) {
+    font-size: 16.5px;
+    line-height: 1.45;
+}
+
+.paginav .next::after, .paginav .prev::before {
+    width: 28px;
+    height: 28px;
+    font-size: 14px;
+}
+
+.paginav .next::after {
+    inset-inline-end: 16px;
+}
+
+.paginav .prev::before {
+    inset-inline-start: 16px;
+}
