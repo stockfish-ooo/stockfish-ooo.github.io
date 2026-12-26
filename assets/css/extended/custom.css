@@ -911,3 +911,10 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .paginav .prev::before {
     inset-inline-start: 16px;
 }
+
+/* Prev/Next label: larger */
+.paginav .title {
+    font-size: 14px;
+    letter-spacing: 0.14em;
+    margin-bottom: 4px;
+}
