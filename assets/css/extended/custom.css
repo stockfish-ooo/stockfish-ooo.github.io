@@ -844,3 +844,23 @@ a:focus-visible, button:focus-visible, input:focus-visible {
         padding-inline-start: 24px;
     }
 }
+
+/* Prev/Next: half-width cards, never a full-width empty box */
+.paginav a {
+    flex: 0 1 calc(50% - 8px);
+    padding-top: 16px;
+    padding-bottom: 16px;
+}
+
+.paginav .next {
+    margin-inline-start: auto;
+    text-align: start;
+    padding-inline-start: 24px;
+}
+
+@media (max-width: 640px) {
+    .paginav a {
+        flex-basis: auto;
+        width: 100%;
+    }
+}
