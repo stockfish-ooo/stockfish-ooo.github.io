@@ -57,6 +57,9 @@ enableRobotsTXT = true
     {name = "rss", url = "/index.xml"},
   ]
 
+[params.assets]
+  disableFingerprinting = true
+
 [params.homeInfoParams]
   Title = "Zhuocheng Zhu"
   Content = "北京大学基础医学八年制，生物统计与生物信息学方向；数学与应用数学双专业。"
