@@ -23,6 +23,10 @@
     --accent-soft: #f7e3dc;
     --shadow: 0 1px 2px rgba(34, 32, 29, 0.04), 0 8px 24px rgba(34, 32, 29, 0.05);
     --shadow-hover: 0 2px 4px rgba(34, 32, 29, 0.05), 0 14px 32px rgba(34, 32, 29, 0.09);
+    --font-sans: "Inter", "Noto Sans SC", -apple-system, BlinkMacSystemFont,
+        "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    --font-serif: "Newsreader", "Noto Serif SC", "Songti SC", "STSong",
+        Georgia, "Times New Roman", serif;
     color-scheme: light;
 }
 
@@ -45,8 +49,7 @@
 }
 
 body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
-        "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+    font-family: var(--font-sans);
     background: var(--theme);
     color: var(--content);
     -webkit-font-smoothing: antialiased;
@@ -58,7 +61,7 @@ body {
 }
 
 h1, h2, h3, .logo a, .entry-header h2, .post-title {
-    font-family: Georgia, "Noto Serif SC", "Songti SC", "STSong", serif;
+    font-family: var(--font-serif);
     color: var(--primary);
     letter-spacing: 0.01em;
 }
@@ -478,7 +481,7 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 
 .not-found-code {
     margin: 0;
-    font-family: Georgia, "Noto Serif SC", serif;
+    font-family: var(--font-serif);
     font-size: 88px;
     font-weight: 700;
     line-height: 1;
