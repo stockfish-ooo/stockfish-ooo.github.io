@@ -1,7 +1,7 @@
 ---
 title: "Projects"
 summary: "我做的项目与工具"
-description: "项目与工具：自研国际象棋 AI、北大成绩与 GPA 工具，以及课程复习网站。"
+description: "项目与工具：北大成绩查询，以及课程复习网站。"
 aliases: ["/projects/"]
 ---
 

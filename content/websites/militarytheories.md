@@ -8,8 +8,7 @@ description: "军事理论课程复习网站：知识点整理与自测题目，
 tags: ["课程复习", "军事理论"]
 categories: ["项目"]
 ShowToc: false
+hideReadingTime: true
 ---
-
-军事理论课程复习网站，包含知识点整理与自测题目。由我整理资料、借助 AI 辅助搭建。
 
 {{< embed src="/websites/militarytheories.html" title="军事理论复习" >}}

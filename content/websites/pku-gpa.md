@@ -1,15 +1,16 @@
 ---
-title: "北大成绩与 GPA 工具"
+title: "北大成绩查询"
 date: 2026-12-26T12:00:00+08:00
 draft: false
-weight: 2
-summary: "统一北京大学本部与医学部的成绩、GPA 与加权分数计算的网站工具。"
-description: "统一北京大学本部与医学部成绩、GPA 与加权分数计算的工具网站，开发中。"
-tags: ["工具", "Web 开发", "北京大学"]
+weight: 1
+summary: "北京大学成绩、GPA 与加权分数的查询与计算工具，已上线，可直接打开使用。"
+description: "北大成绩查询：北京大学成绩、GPA 与加权分数的查询与计算工具，已上线。"
+tags: ["工具", "Web 开发", "北京大学", "GPA"]
 categories: ["项目"]
 ShowToc: false
+hideReadingTime: true
 ---
 
-一个把北京大学本部与医学部的成绩、GPA、加权分数统一计算的网站工具，正在开发中。
+{{< embed src="https://pku-grade-inquiry-ruddy.vercel.app/" title="北大成绩查询" >}}
 
-两边的成绩规则并不完全一致，这个工具的目标是把数据导入与计算规则收拢到一处，一次算清。
+如果在上方登录遇到问题，请点「全屏打开」在新标签页中使用。

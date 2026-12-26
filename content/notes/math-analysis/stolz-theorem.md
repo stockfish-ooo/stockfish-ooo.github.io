@@ -8,8 +8,7 @@ description: "数列极限计算中的重要工具：无穷比无穷型和零比
 tags: ["数学分析", "极限", "Stolz 定理"]
 categories: ["课程笔记"]
 ShowToc: false
+hideReadingTime: true
 ---
-
-数列极限计算中的重要工具：无穷比无穷型和零比零型的 Stolz 定理及其应用。
 
 {{< pdf src="/pdf/stolz-theorem.pdf" title="Stolz 定理 PDF 在线阅读" >}}

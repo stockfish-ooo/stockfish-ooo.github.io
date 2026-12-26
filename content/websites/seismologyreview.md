@@ -8,8 +8,7 @@ description: "地震概论课程复习网站：知识点整理与自测题目，
 tags: ["课程复习", "地震概论"]
 categories: ["项目"]
 ShowToc: false
+hideReadingTime: true
 ---
-
-地震概论课程复习网站，包含知识点整理与自测题目。由我整理资料、借助 AI 辅助搭建。
 
 {{< embed src="/websites/seismologyreview.html" title="地震概论复习" >}}

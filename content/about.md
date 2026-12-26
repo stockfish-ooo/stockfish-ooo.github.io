@@ -1,14 +1,14 @@
 ---
 title: "About"
-description: "朱拙诚：北京大学医学部基础医学院八年制，生物统计与生物信息学方向，数学与应用数学双专业。"
+description: "Zhuocheng Zhu：北京大学基础医学八年制，生物统计与生物信息学方向，数学与应用数学双专业。"
 hideMeta: true
 comments: false
 ShowToc: false
 ---
 
-你好，我是**朱拙诚**（Zhuocheng Zhu），网名 stockfish，来自浙江温州。
+你好，我是 **Zhuocheng Zhu**，网名 stockfish，来自浙江温州。
 
-现就读于北京大学医学部基础医学院八年制本博连读项目，方向为**生物统计与生物信息学**，同时修读**数学与应用数学双专业**。
+现就读于北京大学基础医学八年制，方向为**生物统计与生物信息学**，同时修读**数学与应用数学双专业**。
 
 ## 研究兴趣
 
@@ -19,8 +19,7 @@ ShowToc: false
 
 ## 项目
 
-- **国际象棋 AI**：自训练模型，探索自训练的上限，再研究如何用已有模型权重提升棋力
-- **北大成绩 / GPA 工具**：统一本部与医学部的成绩、GPA 与加权计算
+- **[北大成绩查询](https://pku-grade-inquiry-ruddy.vercel.app/)**：北京大学成绩、GPA 与加权分数的查询与计算工具
 - **课程复习网站**：见 [Projects](/websites/)
 
 ## 这个网站

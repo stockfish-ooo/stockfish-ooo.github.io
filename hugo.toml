@@ -32,8 +32,8 @@ enableRobotsTXT = true
 [params]
   env = "production"
   author = "Zhuocheng Zhu"
-  description = "朱拙诚的个人主页：北京大学医学部基础医学院八年制，生物统计与生物信息学方向，数学与应用数学双专业。记录课程笔记、项目与随笔。"
-  keywords = ["朱拙诚", "Zhuocheng Zhu", "生物统计", "生物信息学", "统计遗传学", "GWAS", "数学分析", "高等代数", "Peking University"]
+  description = "Zhuocheng Zhu 的个人主页：北京大学基础医学八年制，生物统计与生物信息学方向，数学与应用数学双专业。记录课程笔记、项目与随笔。"
+  keywords = ["Zhuocheng Zhu", "stockfish", "生物统计", "生物信息学", "统计遗传学", "GWAS", "数学分析", "高等代数", "Peking University"]
   images = ["/images/avatar.jpg"]
   DateFormat = "2006年1月2日"
   defaultTheme = "auto"
@@ -58,8 +58,8 @@ enableRobotsTXT = true
   ]
 
 [params.homeInfoParams]
-  Title = "Zhuocheng Zhu · 朱拙诚"
-  Content = "北京大学医学部基础医学院八年制，生物统计与生物信息学方向；数学与应用数学双专业。"
+  Title = "Zhuocheng Zhu"
+  Content = "北京大学基础医学八年制，生物统计与生物信息学方向；数学与应用数学双专业。"
   imageUrl = "/images/avatar.jpg"
   imageWidth = 132
   imageHeight = 132

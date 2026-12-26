@@ -559,3 +559,193 @@ a:focus-visible, button:focus-visible, input:focus-visible {
         background: #fff;
     }
 }
+
+/* ---- v2 polish ---- */
+
+/* Nav: animated underline, accent full stop after the logo */
+.logo a::after {
+    content: ".";
+    color: var(--accent);
+}
+
+#menu a {
+    position: relative;
+    padding-bottom: 3px;
+}
+
+#menu a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--accent);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.22s ease;
+}
+
+#menu a:hover::after, #menu a.active::after {
+    transform: scaleX(1);
+}
+
+/* Hero: dotted grid texture + soft accent glow, still flat behind text */
+.home-info {
+    position: relative;
+    overflow: hidden;
+}
+
+.home-info::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(var(--tertiary) 1px, transparent 1.4px);
+    background-size: 22px 22px;
+    opacity: 0.35;
+    mask-image: linear-gradient(115deg, transparent 55%, black 100%);
+    -webkit-mask-image: linear-gradient(115deg, transparent 55%, black 100%);
+    pointer-events: none;
+}
+
+.home-hero, .home-info .entry-footer {
+    position: relative;
+    z-index: 1;
+}
+
+.interest-chips li {
+    border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent);
+    transition: transform 0.18s ease, background-color 0.18s ease;
+}
+
+.interest-chips li:hover {
+    transform: translateY(-1px);
+    background: color-mix(in srgb, var(--accent) 18%, var(--entry));
+}
+
+.btn-primary {
+    box-shadow: 0 6px 16px color-mix(in srgb, var(--accent) 32%, transparent);
+}
+
+/* Cards: section label, tag chips, accent edge on hover */
+.post-entry {
+    position: relative;
+    overflow: hidden;
+}
+
+.post-entry::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: var(--accent);
+    transform: scaleY(0);
+    transform-origin: top;
+    transition: transform 0.22s ease;
+}
+
+.post-entry:hover::before, .post-entry:focus-within::before {
+    transform: scaleY(1);
+}
+
+.entry-section {
+    margin: 0 0 6px;
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--accent);
+}
+
+.entry-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 14px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.entry-tags li {
+    padding: 2px 10px;
+    font-size: 12.5px;
+    line-height: 1.7;
+    color: var(--secondary);
+    background: var(--code-bg);
+    border-radius: 999px;
+}
+
+/* Section / article headers */
+.page-header h1 {
+    position: relative;
+    padding-left: 16px;
+}
+
+.page-header h1::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.18em;
+    bottom: 0.18em;
+    width: 4px;
+    border-radius: 4px;
+    background: var(--accent);
+}
+
+.post-header {
+    padding-bottom: 20px;
+    margin-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+}
+
+.post-description {
+    margin-top: 14px;
+    font-size: 16.5px;
+    line-height: 1.8;
+    color: var(--secondary);
+}
+
+/* Archives timeline */
+.archive-year-header {
+    color: var(--accent);
+}
+
+.archive-month {
+    border-inline-start: 2px solid var(--border);
+    padding-inline-start: 20px;
+    margin-inline-start: 6px;
+}
+
+.archive-entry {
+    padding: 8px 12px;
+    margin-inline-start: -12px;
+    transition: background-color 0.18s ease;
+}
+
+/* Search */
+#searchbox input {
+    box-shadow: var(--shadow);
+    transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+#searchbox input:focus {
+    box-shadow: 0 0 0 4px var(--accent-soft);
+    outline: none;
+}
+
+#searchResults li {
+    transition: border-color 0.18s ease, transform 0.18s ease;
+}
+
+#searchResults li:hover {
+    border-color: var(--accent);
+    transform: translateY(-1px);
+}
+
+/* Embed frame: subtle top bar feel */
+.embed-frame {
+    box-shadow: var(--shadow-hover);
+}

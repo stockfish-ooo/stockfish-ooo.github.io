@@ -3,11 +3,11 @@
     <div class="home-hero">
         {{- if .imageUrl }}
         <div class="home-avatar">
-            <img src="{{ .imageUrl | absURL }}" alt="Zhuocheng Zhu（朱拙诚）的头像" width="{{ .imageWidth | default 120 }}" height="{{ .imageHeight | default 120 }}" />
+            <img src="{{ .imageUrl | absURL }}" alt="Zhuocheng Zhu 的头像" width="{{ .imageWidth | default 120 }}" height="{{ .imageHeight | default 120 }}" />
         </div>
         {{- end }}
         <div class="home-intro">
-            <p class="home-eyebrow">Peking University Health Science Center</p>
+            <p class="home-eyebrow">Peking University</p>
             <header class="entry-header">
                 <h1>{{ .Title | markdownify }}</h1>
             </header>

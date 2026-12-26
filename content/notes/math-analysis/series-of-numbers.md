@@ -8,8 +8,7 @@ description: "数项级数的收敛性理论：比较判别法、Cauchy 判别�
 tags: ["数学分析", "级数", "收敛性"]
 categories: ["课程笔记"]
 ShowToc: false
+hideReadingTime: true
 ---
-
-数项级数的收敛性理论：比较判别法、Cauchy 判别法、d'Alembert 判别法、Raabe 判别法、Leibniz 交错级数判别法，以及绝对收敛与条件收敛。
 
 {{< pdf src="/pdf/series-of-numbers.pdf" title="数项级数 PDF 在线阅读" >}}
